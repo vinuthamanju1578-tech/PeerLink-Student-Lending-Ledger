@@ -1,0 +1,6 @@
+{
+  "name": "PeerLink",
+  "description": "Campus peer-to-peer lending platform with two-sided OTP return verification, dispute resolution, and secure in-app messaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
